@@ -1,0 +1,6 @@
+{
+    global:
+        leanalign_*;
+    local:
+        *;
+};
